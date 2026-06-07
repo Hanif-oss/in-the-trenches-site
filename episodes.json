@@ -1,0 +1,784 @@
+{
+  "podcast": {
+    "title": "In The Trenches",
+    "subtitle": "Real conversations. Honest insights. No filter.",
+    "description": "Running a business isn't easy. The late nights, tough decisions, and constant pressure to grow, adapt, and succeed \u2014 it's all part of the journey. In the Trenches is a business podcast for entrepreneurs, founders, and operators who know what it's like to be in the thick of it.",
+    "author": "Hanif Ibrahim",
+    "link": "https://inthetrenches.com.au",
+    "image": "assets/images/logos/itt-logo.png"
+  },
+  "episodes": [
+    {
+      "id": "s02e14",
+      "season": 2,
+      "episode": 14,
+      "title": "S02E14: The Menopause Conversation We Should\u2019ve Had Years Ago | Dr Julia Rawlinson",
+      "guest": "Dr Julia Rawlinson",
+      "description": "\n        <p>Menopause affects every woman, yet for many people, it\u2019s still a conversation shrouded in confusion, silence, and a lack of information.</p><p>\u00a0</p><p>In this episode of In the Trenches, D...",
+      "pubDate": "Wed, 03 Jun 2026 08:58:47 +0000",
+      "duration": "2008",
+      "imageUrl": "https://img.transistorcdn.com/jqbYxFg4GAOWbzDFdZpYaLKXCVxaShPJxuxJJX6gm0o/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9mNWQ4/YzhmZTAzYWFlNTc1/YjUyZGY2ZjQwNjQ5/YzczMy5wbmc.jpg",
+      "topics": [
+        "Entrepreneurship",
+        "Finance",
+        "Health",
+        "Law",
+        "Psychology",
+        "Society",
+        "Technology"
+      ]
+    },
+    {
+      "id": "s02e13",
+      "season": 2,
+      "episode": 13,
+      "title": "S02E13: What Great Leaders Never Walk Past | Building High-Performance Teams w/Stephen Connell",
+      "guest": "Building High-Performance Teams w/Stephen Connell",
+      "description": "\n        <p>Leadership is tested in the everyday standards we set, the people we hire, and the culture we allow to grow.</p><p>\u00a0</p><p>In this episode of <strong>In the Trenches</strong>, Stephen Conn...",
+      "pubDate": "Tue, 19 May 2026 03:35:59 +0000",
+      "duration": "4913",
+      "imageUrl": "https://img.transistorcdn.com/Asn6Lu3v86lOa_N9G8-GyAI2snz-pQywsH1xOn7ux9g/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS83ODI0/NGE0NmI3NGU4OTNj/MjAwOWIwYzlmNDY1/M2I1MC5wbmc.jpg",
+      "topics": [
+        "Entrepreneurship",
+        "Finance",
+        "Law",
+        "Leadership",
+        "Society",
+        "Technology"
+      ]
+    },
+    {
+      "id": "s02e12",
+      "season": 2,
+      "episode": 12,
+      "title": "AI Legal Risk & IP in the Age of Artificial Intelligence: What Business Owners Must Know | with Juan Perez",
+      "guest": "with Juan Perez",
+      "description": "\n        Artificial intelligence is changing how businesses create, protect, and lose intellectual property. Most business owners are operating blind to the legal risks \u2014 and the opportunity \u2014 that AI...",
+      "pubDate": "Mon, 11 May 2026 07:45:00 +0000",
+      "duration": "3952",
+      "imageUrl": "https://img.transistorcdn.com/W8EGEPf60mD04QkreAd894TXrZ16Q50qcU-LbZjLXFI/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8xZDk2/ZGRmM2NmOGFmZjAx/YzQ0NDUzMzM4ZDY3/NDBlZS5wbmc.jpg",
+      "topics": [
+        "Economics",
+        "Entrepreneurship",
+        "Finance",
+        "Law",
+        "Property",
+        "Technology"
+      ]
+    },
+    {
+      "id": "s02e11",
+      "season": 2,
+      "episode": 11,
+      "title": "Why Great Leaders Communicate Differently: The Real Science of Influence | with Alan Sherwood",
+      "guest": "with Alan Sherwood",
+      "description": "\n        Most leaders think they're communicating well. Their teams think otherwise. And that gap \u2014 invisible to the person at the top \u2014 is where trust erodes, performance suffers, and culture quietly...",
+      "pubDate": "Tue, 28 Apr 2026 01:27:00 +0000",
+      "duration": "4073",
+      "imageUrl": "https://img.transistorcdn.com/1OrRjyX0jIL83F33Aj2Idv6VrUy0Bueht5qyNL_mETk/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS80ZTc5/MTA2OTkxYzBhYmMw/YjRjMDI4M2YyZDZl/MGIzMi5wbmc.jpg",
+      "topics": [
+        "Entrepreneurship",
+        "Finance",
+        "Law",
+        "Leadership",
+        "Society",
+        "Technology"
+      ]
+    },
+    {
+      "id": "s02e10",
+      "season": 2,
+      "episode": 10,
+      "title": "Regenerative Agriculture & The Future of Food: How One CEO Is Turning Waste Into Wealth | with Greg Watts",
+      "guest": "with Greg Watts",
+      "description": "\n        What if the answer to our farming crisis has been sitting in our waste all along?\n\nIn this episode of In The Trenches, Hanif Ibrahim sits down with Greg Watts, CEO of C-Wise, for a fascinatin...",
+      "pubDate": "Mon, 20 Apr 2026 08:42:00 +0000",
+      "duration": "3130",
+      "imageUrl": "https://img.transistorcdn.com/KYM2AHvR2WERni2Wps04Tr7w6s3eUm6AgvqIpeb01ek/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9iN2Qw/OTU3NmVkMDUxMzRl/MzI1OTg2ZGIxYTE3/MGUzNS5wbmc.jpg",
+      "topics": [
+        "Economics",
+        "Entrepreneurship",
+        "Finance",
+        "Health",
+        "Law",
+        "Leadership",
+        "Society",
+        "Technology"
+      ]
+    },
+    {
+      "id": "s02e09",
+      "season": 2,
+      "episode": 9,
+      "title": "Young Men in Crisis: Confidence, Social Skills & What's Really Going Wrong | with Mark Boulton",
+      "guest": "with Mark Boulton",
+      "description": "\n        Something is changing for young men \u2014 and the data, the conversations, and the front-line experience of people working with them points to a real and growing challenge.\n\nIn this episode of In...",
+      "pubDate": "Mon, 06 Apr 2026 10:30:00 +0000",
+      "duration": "3762",
+      "imageUrl": "https://img.transistorcdn.com/GmB9i6lmpEZpztGM5bjwMBn5Bs2QhujubSkvfjdY3nk/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9iYjRj/NjM2NTIwYTA0Yjk1/NDQ1Yzk2ZTNkOTIx/OTY2My5wbmc.jpg",
+      "topics": [
+        "Entrepreneurship",
+        "Finance",
+        "Health",
+        "Law",
+        "Leadership",
+        "Society",
+        "Technology"
+      ]
+    },
+    {
+      "id": "s02e08",
+      "season": 2,
+      "episode": 8,
+      "title": "Australia's Defence Industry Boom: The Massive Opportunity Business Owners Are Missing | with Fred Bkamdin",
+      "guest": "with Fred Bkamdin",
+      "description": "\n        Australia is entering one of the largest defence and shipbuilding booms in its history. And most business owners have no idea what it means for them.\n\nIn this episode of In The Trenches, Hani...",
+      "pubDate": "Thu, 26 Mar 2026 07:40:00 -0100",
+      "duration": "3633",
+      "imageUrl": "https://img.transistorcdn.com/CBsZFU2BlKKPTqBwCo6I9nYMzQnSBcQW4bw3AeutCzE/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9hNWJi/OTRjNDc0MDdiZWI2/NTk4NTE5OTZiNmIx/YjJhOS5wbmc.jpg",
+      "topics": [
+        "Entrepreneurship",
+        "Finance",
+        "Law",
+        "Technology"
+      ]
+    },
+    {
+      "id": "s02e07",
+      "season": 2,
+      "episode": 7,
+      "title": "Australian Economy 2026: What's Really Happening and What It Means for Your Business | with Daniel Gradwell",
+      "guest": "with Daniel Gradwell",
+      "description": "\n        A year is a long time in economics. A lot has changed \u2014 and some things, frustratingly, haven't.\n\nIn this episode of In The Trenches, Hanif Ibrahim welcomes back Daniel Gradwell \u2014 ANZ Economi...",
+      "pubDate": "Wed, 18 Mar 2026 07:50:00 -0100",
+      "duration": "3631",
+      "imageUrl": "https://img.transistorcdn.com/fQbA2QepWs_-ZGzOYuy_Hl5SrVm5-lJix1tGN5GQbvU/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8wMjUw/NmQxNmUwMDk0MmFj/ODFmMjc0MzIwYjU1/ODNiYS5wbmc.jpg",
+      "topics": [
+        "Economics",
+        "Entrepreneurship",
+        "Finance",
+        "Law",
+        "Property",
+        "Technology"
+      ]
+    },
+    {
+      "id": "s02e06",
+      "season": 2,
+      "episode": 6,
+      "title": "Crypto Scams Exposed: How Fraudsters Target Investors and How to Stay Safe | with Gabby Lewis",
+      "guest": "with Gabby Lewis",
+      "description": "\n        Digital exchanges have opened up extraordinary investment opportunities. They've also opened up extraordinary opportunities for scammers \u2014 who are getting smarter, more sophisticated, and mor...",
+      "pubDate": "Thu, 12 Mar 2026 04:03:00 -0100",
+      "duration": "2433",
+      "imageUrl": "https://img.transistorcdn.com/7w1nqt5AnGCAq6WE8g8B9TJlOmfos0xRy_rVYuUg8so/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9mODQ4/ZjIyOWVmY2JiNzY3/ZjhkMzY1MDQ4ZDk4/ZWMyNC5wbmc.jpg",
+      "topics": [
+        "Entrepreneurship",
+        "Finance",
+        "Society",
+        "Technology"
+      ]
+    },
+    {
+      "id": "s02e05",
+      "season": 2,
+      "episode": 5,
+      "title": "Intellectual Property for Business Owners: How to Protect and Monetise Your IP | with Juan Perez",
+      "guest": "with Juan Perez",
+      "description": "\n        Most business owners are sitting on valuable intellectual property and have no idea. And by the time they realise it, someone else may have already claimed it.\n\nIn this episode of In The Tren...",
+      "pubDate": "Mon, 02 Mar 2026 22:39:00 -0100",
+      "duration": "2643",
+      "imageUrl": "https://img.transistorcdn.com/t_vdwRi1wsn0eGRt8KhKQY1cn7ThOtBMWcj-FcCAsT8/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8xMDA5/YzNmODJjYjcxZmNj/ZTcwZTFkZGVkODA3/ZmRhMS5wbmc.jpg",
+      "topics": [
+        "Entrepreneurship",
+        "Finance",
+        "Law",
+        "Property",
+        "Technology"
+      ]
+    },
+    {
+      "id": "s02e04",
+      "season": 2,
+      "episode": 4,
+      "title": "AI & The Future of Business: Why the Rate of Change Will Overwhelm Most Companies | with Frank Moscow",
+      "guest": "with Frank Moscow",
+      "description": "\n        Frank Moscow was there near the beginning \u2014 when Silicon Valley ran on hardware, software was an afterthought, and computer engineering required punch cards. Four decades later, he's watching...",
+      "pubDate": "Fri, 20 Feb 2026 07:15:00 -0100",
+      "duration": "3931",
+      "imageUrl": "https://img.transistorcdn.com/HKhAXXHVRRozRG2Aq1Ukvf87Wy09TGaWysyqAjJDNbE/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS83YzQ1/NjVjNTk2NDczMTI1/NWUwYjQ2ZTk3ZDE4/ZTYxZS5wbmc.jpg",
+      "topics": [
+        "Entrepreneurship",
+        "Finance",
+        "Law",
+        "Technology"
+      ]
+    },
+    {
+      "id": "s02e03",
+      "season": 2,
+      "episode": 3,
+      "title": "Cash Flow vs Profit: Why Profitable Businesses Still Run Out of Money | with Greg Smargiassi",
+      "guest": "with Greg Smargiassi",
+      "description": "\n        Your P&amp;L says you're profitable. Your bank account says otherwise. Sound familiar?\n\nIn this episode of In The Trenches, Hanif Ibrahim sits down with Greg Smargiassi, Founder and CEO of OU...",
+      "pubDate": "Mon, 09 Feb 2026 21:39:00 -0100",
+      "duration": "3270",
+      "imageUrl": "https://img.transistorcdn.com/OXNSAquqeVypurD3WODo3icUrVaDeqRIM2aB2Lx8yIo/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS84MmI5/OGY0OTE2Mzk1MzBm/NzdjMGM0NmVhNDg5/NTVmZi5wbmc.jpg",
+      "topics": [
+        "Entrepreneurship",
+        "Finance",
+        "Law",
+        "Technology"
+      ]
+    },
+    {
+      "id": "s02e02",
+      "season": 2,
+      "episode": 2,
+      "title": "Metabolic Health for Business Owners: Why You're Tired, Foggy & Not Getting Results | with David Beard",
+      "guest": "with David Beard",
+      "description": "\n        You're doing everything you were told. Eating less, moving more, trying to sleep better. And you still feel exhausted, foggy, and stuck.\n\nIn this episode of In The Trenches, Hanif Ibrahim sit...",
+      "pubDate": "Mon, 02 Feb 2026 07:35:00 -0100",
+      "duration": "2841",
+      "imageUrl": "https://img.transistorcdn.com/2PiZX5PUoGcxQ7vQStPjmQZuX9QvLe7y6w5XnBxuzW4/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9mZGNk/MzQxMWUwMmFlY2Ex/NWI1NzhmNmZhNGVk/YjQwMC5wbmc.jpg",
+      "topics": [
+        "Entrepreneurship",
+        "Finance",
+        "Health",
+        "Technology"
+      ]
+    },
+    {
+      "id": "s02e01",
+      "season": 2,
+      "episode": 1,
+      "title": "Annual Planning That Actually Works: How Business Owners Should Set Goals for 2026 | In The Trenches",
+      "guest": "In The Trenches",
+      "description": "\n        Most annual plans are dead by February. Not because the goals were wrong \u2014 because the planning process was.\n\nIn this Season 2 opener of In The Trenches, Hanif Ibrahim and producer Jeremy sit...",
+      "pubDate": "Mon, 19 Jan 2026 02:19:00 -0100",
+      "duration": "4263",
+      "imageUrl": "",
+      "topics": [
+        "Entrepreneurship",
+        "Finance",
+        "Law",
+        "Technology"
+      ]
+    },
+    {
+      "id": "s01e27",
+      "season": 1,
+      "episode": 27,
+      "title": "13 Business Lessons From 26 Conversations: The In The Trenches 2025 Year in Review",
+      "guest": "",
+      "description": "\n        After 26 conversations with founders, executives, operators, coaches, and experts \u2014 the In The Trenches team sat down to pull out the moments that actually changed how they think.\n\nThis year-...",
+      "pubDate": "Sat, 03 Jan 2026 06:36:00 -0100",
+      "duration": "2036",
+      "imageUrl": "",
+      "topics": [
+        "Entrepreneurship",
+        "Finance",
+        "Law",
+        "Leadership",
+        "Psychology",
+        "Technology"
+      ]
+    },
+    {
+      "id": "s01e26",
+      "season": 1,
+      "episode": 26,
+      "title": "How to Start Investing in Crypto in 2026: The Smart, Safe Entry Guide | with Joe Shew",
+      "guest": "with Joe Shew",
+      "description": "\n        You understand the basics. Now it's time to talk about actually getting started \u2014 and doing it properly.\n\nIn this episode of In The Trenches, Hanif Ibrahim welcomes back Joe Shew from the Cry...",
+      "pubDate": "Tue, 09 Dec 2025 06:00:00 -0100",
+      "duration": "2724",
+      "imageUrl": "https://img.transistorcdn.com/k_1dE0fBxvZw1cTN2DQNUBhWneanaEBH-jFvKHm5FSk/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9lZTQ4/NjJhNjgzOTIxYjIx/OTM1NTJhNzM5Y2Fm/OWJhNC5wbmc.jpg",
+      "topics": [
+        "Economics",
+        "Entrepreneurship",
+        "Finance",
+        "Technology"
+      ]
+    },
+    {
+      "id": "s01e25",
+      "season": 1,
+      "episode": 25,
+      "title": "Ethical Hacking Explained: How Cybersecurity Professionals Think Like Attackers | with Matt Breuillac",
+      "guest": "with Matt Breuillac",
+      "description": "\n        Before an attacker can break your business, an ethical hacker tries to get there first. What they find \u2014 and how they think \u2014 will change how you understand security.\n\nIn this episode of In T...",
+      "pubDate": "Tue, 02 Dec 2025 03:10:00 -0100",
+      "duration": "2395",
+      "imageUrl": "https://img.transistorcdn.com/gWuo2DkMzEbq030JT04WJP2FliyyfU3LfJjwV6OWTDU/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9lNzQw/YThjYzVlNGQ3MjFi/ZDdhOWNhYTA0N2U3/YzgzZi5wbmc.jpg",
+      "topics": [
+        "Entrepreneurship",
+        "Finance",
+        "Society",
+        "Technology"
+      ]
+    },
+    {
+      "id": "s01e24",
+      "season": 1,
+      "episode": 24,
+      "title": "Cryptocurrency Explained for Business Owners: What You Need to Know in 2024 | with Joe Shew",
+      "guest": "with Joe Shew",
+      "description": "\n        Cryptocurrency is no longer a fringe conversation. It's a legitimate asset class, a payment infrastructure, and a business consideration that a growing number of owners can no longer afford t...",
+      "pubDate": "Wed, 19 Nov 2025 05:50:00 -0100",
+      "duration": "2748",
+      "imageUrl": "https://img.transistorcdn.com/jedA_L6_1ZGBFvDZgJgJ7x3zgPCnyWf7ndoeuyf-VTQ/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9iYWY4/NjJkY2Q1NWNhZTgy/NGM0MjcyMDM5N2Iw/NGJmMC5wbmc.jpg",
+      "topics": [
+        "Entrepreneurship",
+        "Finance",
+        "Technology"
+      ]
+    },
+    {
+      "id": "s01e23",
+      "season": 1,
+      "episode": 23,
+      "title": "Narcissism in Business & Relationships: How to Spot It and Protect Yourself | with David Szczecinski",
+      "guest": "with David Szczecinski",
+      "description": "\n        Narcissism doesn't just show up in toxic relationships. It shows up in boardrooms, partnerships, leadership teams, and client dynamics \u2014 and most people don't recognise it until significant d...",
+      "pubDate": "Sun, 09 Nov 2025 21:39:00 -0100",
+      "duration": "5126",
+      "imageUrl": "https://img.transistorcdn.com/qmr6rpweMgsc8D2JTc3pk-p--Ti6m6-Y79S7HB4grhU/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS82ZWEz/Nzk5YzZiZTUxODIw/M2M1YWE5OWM2ZDJm/NmFkZC5wbmc.jpg",
+      "topics": [
+        "Entrepreneurship",
+        "Finance",
+        "Health",
+        "Law",
+        "Leadership",
+        "Psychology",
+        "Technology"
+      ]
+    },
+    {
+      "id": "s01e22",
+      "season": 1,
+      "episode": 22,
+      "title": "The Real Secret to Great Leadership: What Nobody Teaches You About Leading People | with Ted Thacker",
+      "guest": "with Ted Thacker",
+      "description": "\n        Everyone talks about leadership. Very few people actually understand what makes it work \u2014 or why most leaders unconsciously undermine the very people they're trying to lead.\n\nIn this episode ...",
+      "pubDate": "Fri, 31 Oct 2025 08:36:00 -0100",
+      "duration": "2338",
+      "imageUrl": "https://img.transistorcdn.com/iIh99vmFDr_mcC6DtVyPTTxcjA8NgN7o7Iq_wBVRVxw/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9kM2I0/MmZhOWRjYWNlZmVh/MTVkNGM3ZjRmMjBk/OWE4Zi5wbmc.jpg",
+      "topics": [
+        "Entrepreneurship",
+        "Finance",
+        "Law",
+        "Leadership",
+        "Psychology",
+        "Technology"
+      ]
+    },
+    {
+      "id": "s01e21",
+      "season": 1,
+      "episode": 21,
+      "title": "Overcoming Fear in Business & Life: The Self-Talk Trap Holding You Back | with Ted Thacker",
+      "guest": "with Ted Thacker",
+      "description": "\n        The voice in your head is either your greatest asset or your worst enemy. For most people, it's the latter \u2014 and they've never been taught how to change it.\n\nIn this episode of In The Trenche...",
+      "pubDate": "Fri, 24 Oct 2025 10:51:00 +0000",
+      "duration": "2414",
+      "imageUrl": "https://img.transistorcdn.com/X6lgkfhonUFwl7OehIXSTWgAKwNRLB2WRKir8d2_vA4/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9hNjFh/YzY5MTA2NWI0NmU0/MjI2NDBiMzNjYTdi/OTdkZS5wbmc.jpg",
+      "topics": [
+        "Entrepreneurship",
+        "Finance",
+        "Law",
+        "Leadership",
+        "Psychology",
+        "Technology"
+      ]
+    },
+    {
+      "id": "s01e20",
+      "season": 1,
+      "episode": 20,
+      "title": "First Home Buyer Guide Australia: 10 Things You Must Know Before You Buy | with Paula Abbott",
+      "guest": "with Paula Abbott",
+      "description": "\n        Buying your first home is one of the biggest financial decisions you'll ever make. Most people walk into it significantly underprepared \u2014 and it costs them.\n\nIn this episode of In The Trenche...",
+      "pubDate": "Mon, 13 Oct 2025 09:01:00 +0000",
+      "duration": "3207",
+      "imageUrl": "https://img.transistorcdn.com/5bWPoHbTiO6TP4jAy57LD_rsTP6ID4RNYpFhLVQsNqA/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS81NDcx/ZjcxMmVhYjM1NDM5/Njg0NDZhNWQ1ZTRk/YmQxZS5wbmc.jpg",
+      "topics": [
+        "Entrepreneurship",
+        "Finance",
+        "Law",
+        "Property",
+        "Technology"
+      ]
+    },
+    {
+      "id": "s01e19",
+      "season": 1,
+      "episode": 19,
+      "title": "Building a Business From a Passion: The Lawn Care Entrepreneur's Playbook | In The Trenches",
+      "guest": "In The Trenches",
+      "description": "\n        What does it take to turn a backyard obsession into a legitimate business \u2014 and then scale it beyond what most people think is possible in a trade?\n\nIn this episode of In The Trenches, Hanif ...",
+      "pubDate": "Fri, 03 Oct 2025 10:14:00 +0000",
+      "duration": "2317",
+      "imageUrl": "https://img.transistorcdn.com/we2wWLJ_V0J94wOEyE1qH_AXbiGsyGPx83qzUW721EQ/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8xMTE3/YjA4MWY5OTA4ZWNi/MzE5OTUwODQwZWU5/NmM4ZC5wbmc.jpg",
+      "topics": [
+        "Economics",
+        "Entrepreneurship",
+        "Finance",
+        "Law",
+        "Technology"
+      ]
+    },
+    {
+      "id": "s01e18",
+      "season": 1,
+      "episode": 18,
+      "title": "SMSF Explained: Is a Self-Managed Super Fund Right for Your Business? | In The Trenches",
+      "guest": "In The Trenches",
+      "description": "\n        Self-managed super funds promise freedom, flexibility, and control over your retirement future. But they're not right for everyone \u2014 and the mistakes people make with them can be costly.\n\nIn ...",
+      "pubDate": "Fri, 26 Sep 2025 08:55:00 +0000",
+      "duration": "2275",
+      "imageUrl": "https://img.transistorcdn.com/IjcX1MunSip-8HPx1XrEF4xceRgTVAxG8hrpvpIY4TY/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9hMzg2/YzI3ZjE4OGRjZWMz/ODI3ODI1ZmU3NjAz/NTc4OC5wbmc.jpg",
+      "topics": [
+        "Entrepreneurship",
+        "Finance",
+        "Property",
+        "Technology"
+      ]
+    },
+    {
+      "id": "s01e17",
+      "season": 1,
+      "episode": 17,
+      "title": "Australia's Right to Disconnect Law: What Every Employer Needs to Know NOW | with Patrick Mullally",
+      "guest": "with Patrick Mullally",
+      "description": "\n        Australia's new Right to Disconnect legislation is now law \u2014 and most employers still don't fully understand what it means for them.\n\nIn this episode of In The Trenches, Hanif Ibrahim sits do...",
+      "pubDate": "Fri, 19 Sep 2025 07:40:00 +0000",
+      "duration": "4063",
+      "imageUrl": "https://img.transistorcdn.com/IXgzAhiPKM0jcufRP7hDEAA3ftuMSED-e39BivAvUS4/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9mMDMw/MTRiNGZjNzA3NmY1/ZjJmYjYwNWViOGIx/MzczNS5wbmc.jpg",
+      "topics": [
+        "Entrepreneurship",
+        "Finance",
+        "Law",
+        "Leadership",
+        "Society",
+        "Technology"
+      ]
+    },
+    {
+      "id": "s01e16",
+      "season": 1,
+      "episode": 16,
+      "title": "Perth Property Investment 2024: Where to Find Real Value Right Now | with Peter Gavalas",
+      "guest": "with Peter Gavalas",
+      "description": "\n        The Perth property market has been moving fast. But where is the real value \u2014 and what are smart investors actually doing?\n\nIn this episode of In The Trenches, Hanif Ibrahim sits down with Pe...",
+      "pubDate": "Sat, 13 Sep 2025 01:42:00 +0000",
+      "duration": "1630",
+      "imageUrl": "https://img.transistorcdn.com/Hgm6PjJqM00uGB0q3WReYFfUxQRyZ2PPDlTAL5wiqlw/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9hOGVl/Njk0MDgyY2E2Yjky/YWFkMmQxZTQzODRk/YmYxNC5wbmc.jpg",
+      "topics": [
+        "Economics",
+        "Entrepreneurship",
+        "Finance",
+        "Property",
+        "Technology"
+      ]
+    },
+    {
+      "id": "s01e15",
+      "season": 1,
+      "episode": 15,
+      "title": "From Veterinarian to Entrepreneur: Dr. Ian Barron's Unexpected Business Journey | In The Trenches",
+      "guest": "In The Trenches",
+      "description": "\n        Some business owners always knew they'd build something. Others stumble into it through a completely unexpected path \u2014 and that journey often makes for the most instructive story.\n\nIn this ep...",
+      "pubDate": "Fri, 05 Sep 2025 10:25:00 +0000",
+      "duration": "4667",
+      "imageUrl": "https://img.transistorcdn.com/LGfgvjOgkB_GtX4DqQZHdl4t1Ku73G3VWS8_p-d3ihc/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9jNDYy/OGY2MmZkOGQzMWY4/YjFmMWFlMDcwMGVi/ZTlmNS5wbmc.jpg",
+      "topics": [
+        "Economics",
+        "Entrepreneurship",
+        "Finance",
+        "Law",
+        "Psychology",
+        "Technology"
+      ]
+    },
+    {
+      "id": "s01e14",
+      "season": 1,
+      "episode": 14,
+      "title": "Turning Passion Into Profit: How Bernie Janes Built a Business Around Fun | In The Trenches",
+      "guest": "In The Trenches",
+      "description": "\n        What if the business you love building and the business that makes serious money didn't have to be two different things?\n\nIn this episode of In The Trenches, Hanif Ibrahim sits down with Bern...",
+      "pubDate": "Fri, 29 Aug 2025 10:22:00 +0000",
+      "duration": "2408",
+      "imageUrl": "https://img.transistorcdn.com/CIZiLjUObfEC6Gag4Ax7OJOCAYuI_NmGz3KVHPJ8zic/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8xMTA3/YjQyOTFmOTkwMGI4/N2E0ZGU4MDUxY2Y3/Njc2Mi5wbmc.jpg",
+      "topics": [
+        "Economics",
+        "Entrepreneurship",
+        "Finance",
+        "Law",
+        "Technology"
+      ]
+    },
+    {
+      "id": "s01e13",
+      "season": 1,
+      "episode": 13,
+      "title": "Why Most Businesses Can't Be Sold (And How to Fix It Before It's Too Late) | with Adrien Giraud",
+      "guest": "with Adrien Giraud",
+      "description": "\n        Most business owners plan to sell their business one day. Most of them have no idea their business isn't actually worth what they think \u2014 or structured in a way that would survive due diligen...",
+      "pubDate": "Fri, 22 Aug 2025 10:16:00 +0000",
+      "duration": "4651",
+      "imageUrl": "https://img.transistorcdn.com/FyeWcwhICsT7cJt98PMwfXom7maUgk7y5wsCyEW3vp0/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8xMDc5/ZTBhMmYxNTM4YmQ1/ODBmNzBjYjMwNjgy/OWJmYS5wbmc.jpg",
+      "topics": [
+        "Entrepreneurship",
+        "Finance",
+        "Law",
+        "Technology"
+      ]
+    },
+    {
+      "id": "s01e12",
+      "season": 1,
+      "episode": 12,
+      "title": "How to Build a Restaurant Brand That Stands Out: Inside MODU Bar & Kitchen | with Raymond Kwok",
+      "guest": "with Raymond Kwok",
+      "description": "\n        In one of the most competitive industries in the world, Raymond Kwok built something people actually talk about. MODU Bar &amp; Kitchen isn't just a restaurant \u2014 it's an experience, a brand, ...",
+      "pubDate": "Fri, 15 Aug 2025 11:18:00 +0000",
+      "duration": "3757",
+      "imageUrl": "https://img.transistorcdn.com/23IrNB4tSRR-8UpxMKLg2PLPKJvSadGjfRB6fVwbc-g/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9hZWM5/OTNjZTQzZWY4NjI3/Y2U3ZjFhNTk0MTE1/MmQ0Zi5wbmc.jpg",
+      "topics": [
+        "Economics",
+        "Entrepreneurship",
+        "Finance",
+        "Law",
+        "Leadership",
+        "Technology"
+      ]
+    },
+    {
+      "id": "s01e11",
+      "season": 1,
+      "episode": 11,
+      "title": "BONUS: David Egerton-Warburton on Land, Purpose & the Long Game in Australian Business | In The Trenches",
+      "guest": "In The Trenches",
+      "description": "\n        The conversation wasn't finished \u2014 so we kept going.\n\nThis bonus episode continues Hanif Ibrahim's conversation with David Egerton-Warburton, picking up where the main episode left off and go...",
+      "pubDate": "Fri, 08 Aug 2025 10:18:00 +0000",
+      "duration": "2062",
+      "imageUrl": "https://img.transistorcdn.com/0KTwaPH84I58ac3mHw8wB2Qc62SIgd628uv1neiebHA/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS82ODkw/ZmRmMzI0N2ZiOTRm/Mzk1Yzc3MjBmOTE0/ODJjZC5wbmc.jpg",
+      "topics": [
+        "Entrepreneurship",
+        "Finance",
+        "Law",
+        "Leadership",
+        "Technology"
+      ]
+    },
+    {
+      "id": "s01e10",
+      "season": 1,
+      "episode": 10,
+      "title": "Family Business, Legacy & Farming: Building Something That Lasts Generations | with David Egerton-Warburton",
+      "guest": "with David Egerton-Warburton",
+      "description": "\n        Some businesses are built for profit. Others are built to last a lifetime \u2014 and to mean something beyond the balance sheet.\n\nIn this episode of In The Trenches, Hanif Ibrahim sits down with D...",
+      "pubDate": "Fri, 01 Aug 2025 08:25:00 +0000",
+      "duration": "3350",
+      "imageUrl": "https://img.transistorcdn.com/P1SrBosdnXvRepi0ZQJrweV1VYN7NkSyCKyo75fYVWg/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS81NWU5/YzllNDM4MDg5YTJi/ZjYxNWFkYjRhYjFk/YTNiZi5wbmc.jpg",
+      "topics": [
+        "Entrepreneurship",
+        "Finance",
+        "Law",
+        "Technology"
+      ]
+    },
+    {
+      "id": "s01e09",
+      "season": 1,
+      "episode": 9,
+      "title": "Menopause in the Workplace: What Business Leaders Need to Know | with Mirina Muir",
+      "guest": "with Mirina Muir",
+      "description": "\n        Menopause affects half the population \u2014 and the business world has been almost entirely silent about it. That silence has a cost.\n\nIn this episode of In The Trenches, Hanif Ibrahim sits down ...",
+      "pubDate": "Fri, 18 Jul 2025 07:55:00 +0000",
+      "duration": "2882",
+      "imageUrl": "https://img.transistorcdn.com/vjTjXu8sldSgRYhS-vYsojtP_d-jXXtMRxe_T8BM7xI/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8zYjJk/YjU3NmE0NTg3Y2Qz/OWY5NDgxMDc0YmUx/MzljMy5wbmc.jpg",
+      "topics": [
+        "Entrepreneurship",
+        "Finance",
+        "Health",
+        "Law",
+        "Leadership",
+        "Society",
+        "Technology"
+      ]
+    },
+    {
+      "id": "s01e08",
+      "season": 1,
+      "episode": 8,
+      "title": "Town Planning Explained: How Zoning & Development Decisions Affect Every Business Owner | with Joe Algeri",
+      "guest": "with Joe Algeri",
+      "description": "\n        Town planning feels like someone else's problem \u2014 until it's yours. And by then, it's usually expensive.\n\nIn this episode of In The Trenches, Hanif Ibrahim sits down with Joe Algeri to unpack...",
+      "pubDate": "Mon, 14 Jul 2025 03:11:00 +0000",
+      "duration": "2957",
+      "imageUrl": "",
+      "topics": [
+        "Entrepreneurship",
+        "Finance",
+        "Law",
+        "Property",
+        "Technology"
+      ]
+    },
+    {
+      "id": "s01e07",
+      "season": 1,
+      "episode": 7,
+      "title": "What Great Marketing Really Is (It's Not What You Think): A Business Owner's Honest Guide | In The Trenches",
+      "guest": "In The Trenches",
+      "description": "\n        Most businesses think marketing is about advertising. They're wrong \u2014 and that misunderstanding is costing them.\n\nIn this episode of In The Trenches, Hanif Ibrahim sits down with Russell Smit...",
+      "pubDate": "Fri, 27 Jun 2025 08:27:00 +0000",
+      "duration": "2078",
+      "imageUrl": "https://img.transistorcdn.com/trATu9-EVpVGjr-jp_NBU_R4cmAFhS5VwJokSILEAzY/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS81ODI1/MjZhYWYxYmJiOWEx/ZDU2OGVhMGM4MDQ2/MDc2Yy5wbmc.jpg",
+      "topics": [
+        "Economics",
+        "Entrepreneurship",
+        "Finance",
+        "Law",
+        "Leadership",
+        "Society",
+        "Technology"
+      ]
+    },
+    {
+      "id": "s01e06",
+      "season": 1,
+      "episode": 6,
+      "title": "Leading Through Financial Crisis: What Business Owners Must Do When Cash Runs Tight | In The Trenches",
+      "guest": "In The Trenches",
+      "description": "\n        Cash flow crises don't announce themselves. One quarter everything looks fine \u2014 and the next, you're wondering how to make payroll.\n\nIn this episode of In The Trenches, Hanif Ibrahim sits dow...",
+      "pubDate": "Fri, 20 Jun 2025 08:35:00 +0000",
+      "duration": "3575",
+      "imageUrl": "https://img.transistorcdn.com/3jMbNC6y-TK04dmfQt_OtwiAOsuJ5UDNUKu_Jc5tMIA/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9mYjU5/MDUwZGVkZDJkMDBl/OTA1NTU1ZDBiZGI2/YTljNS5wbmc.jpg",
+      "topics": [
+        "Entrepreneurship",
+        "Finance",
+        "Law",
+        "Leadership",
+        "Psychology",
+        "Technology"
+      ]
+    },
+    {
+      "id": "s01e05",
+      "season": 1,
+      "episode": 5,
+      "title": "Leading with Influence, Not Authority: How Great Leaders Actually Get Results | In The Trenches",
+      "guest": "In The Trenches",
+      "description": "\n        The best leaders in the world don't get results through hierarchy \u2014 they get results through influence. And that's a skill most people were never taught.\n\nIn this episode of In The Trenches, ...",
+      "pubDate": "Fri, 13 Jun 2025 07:29:00 +0000",
+      "duration": "4249",
+      "imageUrl": "https://img.transistorcdn.com/Wu81YuCak4uYtJCwmVpTAYZY0maT7uVa1_TjumhGWRw/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS81YjIy/ZDEyYzhiOTFiZDYz/MWU5NzBmZmM2MDVh/ZmM4NC5wbmc.jpg",
+      "topics": [
+        "Entrepreneurship",
+        "Finance",
+        "Law",
+        "Leadership",
+        "Society",
+        "Technology"
+      ]
+    },
+    {
+      "id": "s01e04",
+      "season": 1,
+      "episode": 4,
+      "title": "How to Build a Business That Runs Without You: Systems, Delegation & Real Freedom | In The Trenches",
+      "guest": "In The Trenches",
+      "description": "\n        The goal of every entrepreneur should be to build a business that doesn't need them \u2014 but most end up building a very expensive job instead.\n\nIn this episode of In The Trenches, Hanif Ibrahim...",
+      "pubDate": "Fri, 06 Jun 2025 03:07:00 +0000",
+      "duration": "2234",
+      "imageUrl": "https://img.transistorcdn.com/v_wbPvZPeVX6Tk20kRNCoXCZ5oOqzj49fUcOUtz_XHM/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8xNTBk/NmZjOWFhNzQ4MTI0/NTkxZTNiZTgwZDRk/YmViNS5wbmc.jpg",
+      "topics": [
+        "Entrepreneurship",
+        "Finance",
+        "Law",
+        "Leadership",
+        "Psychology",
+        "Technology"
+      ]
+    },
+    {
+      "id": "s01e03",
+      "season": 1,
+      "episode": 3,
+      "title": "Cybersecurity for Business Owners: The Costly Mistakes Leaders Keep Making | In The Trenches",
+      "guest": "In The Trenches",
+      "description": "\n        Most business owners think cybersecurity is an IT problem. It's not \u2014 it's a business problem. And it's costing Australian companies millions.\n\nIn this episode of In The Trenches, Hanif Ibrah...",
+      "pubDate": "Fri, 30 May 2025 04:55:00 +0000",
+      "duration": "2809",
+      "imageUrl": "https://img.transistorcdn.com/97wvEVGYnrbhQhmd5U1Rs5gCdzVhGMOM6Z2bN4nlaHo/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8wZDQ4/ZmJiNGJlOTRjMDZk/ZTg4NWNkZDczNzVl/YzU2NS5wbmc.jpg",
+      "topics": [
+        "Entrepreneurship",
+        "Finance",
+        "Law",
+        "Leadership",
+        "Society",
+        "Technology"
+      ]
+    },
+    {
+      "id": "s01e02",
+      "season": 1,
+      "episode": 2,
+      "title": "Endure First, Win Later: The Mindset That Separates Successful Entrepreneurs | In The Trenches",
+      "guest": "In The Trenches",
+      "description": "\n        Success rarely arrives on schedule. The entrepreneurs who win are usually the ones who learned to endure when everything said quit.\n\nIn this episode of In The Trenches, host Hanif Ibrahim sit...",
+      "pubDate": "Fri, 30 May 2025 04:47:00 +0000",
+      "duration": "3974",
+      "imageUrl": "https://img.transistorcdn.com/h9yu84c_u3n4Nrkpc1MoDgm0U8myOkDSJxtcNA70rtU/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9iMDEw/ZDhjOTQ1OTE2NGI1/MGI2NDQwZTExNzU3/ZTkxOC5wbmc.jpg",
+      "topics": [
+        "Economics",
+        "Entrepreneurship",
+        "Finance",
+        "Law",
+        "Leadership",
+        "Psychology",
+        "Technology"
+      ]
+    },
+    {
+      "id": "s01e01",
+      "season": 1,
+      "episode": 1,
+      "title": "Australian Economy 2024: What Business Owners NEED to Know Right Now | with Daniel Gradwell",
+      "guest": "with Daniel Gradwell",
+      "description": "\n        What's actually happening in the Australian economy \u2014 and what does it mean for your business?\n\nIn this debut episode of In The Trenches, host Hanif Ibrahim sits down with Daniel Gradwell, Ec...",
+      "pubDate": "Fri, 30 May 2025 04:32:00 +0000",
+      "duration": "3809",
+      "imageUrl": "https://img.transistorcdn.com/lbBjObQ7n_WKpRfcnYHRYLXz3oC1irwczCdbzAFJwVM/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9jOGNh/MTYyZTBiMWUzNzE0/MmI0NGYwMTc4NmIz/NzAyYS5wbmc.jpg",
+      "topics": [
+        "Economics",
+        "Entrepreneurship",
+        "Finance",
+        "Law",
+        "Property",
+        "Technology"
+      ]
+    },
+    {
+      "id": "s01e01",
+      "season": 1,
+      "episode": 1,
+      "title": "'In the Trenches' Trailer",
+      "guest": "",
+      "description": "\n        Running a business isn't easy. The late nights, tough decisions, and constant pressure to grow, adapt, and succeed\u2014it's all part of the journey. In the Trenches is a business podcast created ...",
+      "pubDate": "Thu, 29 May 2025 02:48:00 +0000",
+      "duration": "121",
+      "imageUrl": "",
+      "topics": [
+        "Entrepreneurship",
+        "Finance",
+        "Law",
+        "Leadership"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="In The Trenches - A business podcast for entrepreneurs and founders. Real conversations, honest insights, no filter. Featuring industry leaders and business owners.">
+    <meta name="keywords" content="business podcast, entrepreneurship, finance, leadership, Australian business, business strategy, startup">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://inthetrenches.com.au/">
+    <meta property="og:title" content="In The Trenches | Real Conversations. Honest Insights.">
+    <meta property="og:description" content="A business podcast for entrepreneurs, founders, and operators who know what it's like to be in the thick of it.">
+    <meta property="og:image" content="https://inthetrenches.com.au/assets/images/logos/itt-og-image.png">
+    
+    <!-- Twitter Card -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://inthetrenches.com.au/">
+    <meta property="twitter:title" content="In The Trenches | Real Conversations. Honest Insights.">
+    <meta property="twitter:description" content="A business podcast for entrepreneurs, founders, and operators.">
+    <meta property="twitter:image" content="https://inthetrenches.com.au/assets/images/logos/itt-og-image.png">
+    
+    <!-- Structured Data (Schema.org) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Podcast",
+        "name": "In The Trenches",
+        "description": "Running a business isn't easy. In the Trenches is a business podcast for entrepreneurs, founders, and operators who know what it's like to be in the thick of it.",
+        "author": {
+            "@type": "Person",
+            "name": "Hanif Ibrahim"
+        },
+        "image": "https://inthetrenches.com.au/assets/images/logos/itt-logo.png",
+        "url": "https://inthetrenches.com.au",
+        "isPartOf": {
+            "@type": "PodcastSeries",
+            "name": "In The Trenches"
+        }
+    }
+    </script>
+    
+    <title>In The Trenches | Real Conversations. Honest Insights.</title>
+    <link rel="canonical" href="https://inthetrenches.com.au/">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #1a1a1a;
+            background: #ffffff;
+        }
+        
+        /* Header */
+        header {
+            border-bottom: 1px solid #f0f0f0;
+            padding: 1.5rem 0;
+            background: #ffffff;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            text-decoration: none;
+            color: #1a1a1a;
+            font-weight: 700;
+        }
+        
+        .logo img {
+            height: 40px;
+            width: auto;
+        }
+        
+        .logo-text h1 {
+            font-size: 1.5rem;
+            margin: 0;
+        }
+        
+        .logo-text small {
+            font-size: 0.7rem;
+            color: #999;
+            display: block;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        nav a {
+            margin-left: 2.5rem;
+            text-decoration: none;
+            color: #1a1a1a;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: color 0.3s;
+        }
+        
+        nav a:hover {
+            color: #0066cc;
+        }
+        
+        /* Hero Section */
+        .hero {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+        
+        .hero p {
+            font-size: 1.1rem;
+            color: #666;
+            max-width: 700px;
+            margin: 0 auto 2rem;
+        }
+        
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            margin: 2rem 0;
+            font-size: 0.95rem;
+            color: #666;
+        }
+        
+        .hero-cta {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin: 2.5rem 0;
+            flex-wrap: wrap;
+        }
+        
+        .btn {
+            padding: 0.75rem 1.5rem;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            display: inline-block;
+        }
+        
+        .btn-primary {
+            background: #0066cc;
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            background: #0052a3;
+        }
+        
+        .btn-secondary {
+            background: #f0f0f0;
+            color: #1a1a1a;
+        }
+        
+        .btn-secondary:hover {
+            background: #e0e0e0;
+        }
+        
+        /* Episodes Section */
+        .episodes-section {
+            max-width: 1200px;
+            margin: 4rem auto;
+            padding: 0 2rem;
+        }
+        
+        .section-label {
+            text-transform: uppercase;
+            font-size: 0.75rem;
+            letter-spacing: 2px;
+            color: #999;
+            margin-bottom: 1rem;
+        }
+        
+        .section-heading {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .section-desc {
+            color: #666;
+            margin-bottom: 2rem;
+        }
+        
+        /* Filters */
+        .filters {
+            margin: 2rem 0;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+        
+        .filter-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+        }
+        
+        .filter-group label {
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: #666;
+            display: block;
+            width: 100%;
+        }
+        
+        .filter-btn {
+            padding: 0.5rem 1rem;
+            border: 1px solid #ddd;
+            background: white;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            transition: all 0.3s;
+        }
+        
+        .filter-btn:hover {
+            border-color: #0066cc;
+            color: #0066cc;
+        }
+        
+        .filter-btn.active {
+            background: #0066cc;
+            color: white;
+            border-color: #0066cc;
+        }
+        
+        /* Episodes Grid */
+        .episodes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .episode-card {
+            background: white;
+            border: 1px solid #f0f0f0;
+            border-radius: 8px;
+            overflow: hidden;
+            transition: all 0.3s;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .episode-card:hover {
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            transform: translateY(-2px);
+        }
+        
+        .episode-image {
+            width: 100%;
+            height: 280px;
+            background: linear-gradient(135deg, #f5f5f5 0%, #e8e8e8 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+        
+        .episode-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .episode-avatar {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            font-weight: bold;
+            font-size: 1.5rem;
+        }
+        
+        .episode-content {
+            padding: 1.5rem;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .episode-meta {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            color: #999;
+            margin-bottom: 0.5rem;
+        }
+        
+        .episode-title {
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+            line-height: 1.3;
+            flex: 1;
+        }
+        
+        .episode-guest {
+            color: #666;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+        
+        .episode-topics {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .topic-tag {
+            display: inline-block;
+            padding: 0.25rem 0.75rem;
+            background: #f0f0f0;
+            color: #666;
+            border-radius: 3px;
+            font-size: 0.75rem;
+            font-weight: 500;
+        }
+        
+        .episode-actions {
+            display: flex;
+            gap: 1rem;
+        }
+        
+        .episode-actions a {
+            flex: 1;
+            padding: 0.5rem;
+            text-align: center;
+            text-decoration: none;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: #0066cc;
+            transition: all 0.3s;
+        }
+        
+        .episode-actions a:hover {
+            background: #0066cc;
+            color: white;
+            border-color: #0066cc;
+        }
+        
+        /* Footer */
+        footer {
+            background: #f9f9f9;
+            border-top: 1px solid #f0f0f0;
+            padding: 3rem 0;
+            margin-top: 4rem;
+        }
+        
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+        
+        .footer-logo img {
+            height: 40px;
+            width: auto;
+        }
+        
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .footer-section h3 {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            margin-bottom: 1rem;
+            letter-spacing: 1px;
+        }
+        
+        .footer-section a {
+            display: block;
+            margin-bottom: 0.75rem;
+            color: #666;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-section a:hover {
+            color: #0066cc;
+        }
+        
+        .footer-bottom {
+            border-top: 1px solid #f0f0f0;
+            padding-top: 2rem;
+            text-align: center;
+            color: #999;
+            font-size: 0.9rem;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            
+            nav a {
+                margin-left: 1.5rem;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .hero-stats {
+                gap: 1.5rem;
+            }
+            
+            .episodes-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <a href="/" class="logo">
+                <div class="logo-text">
+                    <h1>In The Trenches</h1>
+                    <small>By The Finance Agency</small>
+                </div>
+            </a>
+            <nav>
+                <a href="#episodes">Episodes</a>
+                <a href="/about">About</a>
+                <a href="#listen">Listen</a>
+                <a href="/free">Listen Free</a>
+            </nav>
+        </div>
+    </header>
+    
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Real conversations.<br>Honest insights.<br>No filter.</h1>
+        <p>Running a business isn't easy. The late nights, tough decisions, and constant pressure to grow — In The Trenches is a podcast for entrepreneurs, founders, and operators who know what it's like to be in the thick of it.</p>
+        
+        <div class="hero-stats">
+            <div>★★★★★</div>
+            <div id="episode-count">40+ Episodes</div>
+            <div>2 Seasons</div>
+            <div>Global Guests</div>
+            <div>New Weekly</div>
+        </div>
+        
+        <div class="hero-cta">
+            <a href="#featured" class="btn btn-primary">Listen Now</a>
+            <a href="https://open.spotify.com/show/..." class="btn btn-secondary">Spotify</a>
+            <a href="https://www.youtube.com/@InTheTrenches" class="btn btn-secondary">YouTube</a>
+            <a href="https://podcasts.apple.com/..." class="btn btn-secondary">Apple Podcasts</a>
+        </div>
+    </section>
+    
+    <!-- Episodes Section -->
+    <section class="episodes-section" id="episodes">
+        <div class="section-label">● All Episodes</div>
+        <h2 class="section-heading">Explore the Conversations</h2>
+        <p class="section-desc">Finance. Leadership. Science. Law. Health. Psychology. Society — and more. Browse all or filter by topic.</p>
+        
+        <!-- Filters -->
+        <div class="filters">
+            <div class="filter-group">
+                <label>Filter by season</label>
+                <button class="filter-btn active" data-filter="season" data-value="all">All</button>
+                <button class="filter-btn" data-filter="season" data-value="2">Season 2</button>
+                <button class="filter-btn" data-filter="season" data-value="1">Season 1</button>
+            </div>
+            
+            <div class="filter-group">
+                <label>Filter by topic</label>
+                <button class="filter-btn active" data-filter="topic" data-value="all">All Topics</button>
+                <button class="filter-btn" data-filter="topic" data-value="Leadership">Leadership</button>
+                <button class="filter-btn" data-filter="topic" data-value="Finance">Finance</button>
+                <button class="filter-btn" data-filter="topic" data-value="Economics">Economics</button>
+                <button class="filter-btn" data-filter="topic" data-value="Psychology">Psychology</button>
+                <button class="filter-btn" data-filter="topic" data-value="Technology">Technology</button>
+                <button class="filter-btn" data-filter="topic" data-value="Law">Law</button>
+                <button class="filter-btn" data-filter="topic" data-value="Health">Health</button>
+                <button class="filter-btn" data-filter="topic" data-value="Entrepreneurship">Entrepreneurship</button>
+                <button class="filter-btn" data-filter="topic" data-value="Property">Property</button>
+                <button class="filter-btn" data-filter="topic" data-value="Society">Society</button>
+            </div>
+        </div>
+        
+        <!-- Episodes Grid -->
+        <div class="episodes-grid" id="episodes-grid">
+            <!-- Populated by JavaScript -->
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <div class="logo-text">
+                    <h2>In The Trenches</h2>
+                    <small>By The Finance Agency</small>
+                </div>
+            </div>
+            
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3>Listen On</h3>
+                    <a href="https://open.spotify.com/show/...">Spotify</a>
+                    <a href="https://podcasts.apple.com/...">Apple Podcasts</a>
+                    <a href="https://www.youtube.com/@InTheTrenches">YouTube</a>
+                    <a href="https://music.amazon.com/...">Amazon Music</a>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>More</h3>
+                    <a href="#episodes">Episodes</a>
+                    <a href="/about">About</a>
+                    <a href="/contact">Contact</a>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Finance Agency</h3>
+                    <a href="https://financeagency.com.au">Visit Website</a>
+                    <a href="https://financeagency.com.au/contact">Get In Touch</a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 In The Trenches. Powered by The Finance Agency.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script>
+        // Load episodes from JSON
+        async function loadEpisodes() {
+            try {
+                const response = await fetch('episodes.json');
+                const data = await response.json();
+                renderEpisodes(data.episodes);
+                updateEpisodeCount(data.episodes);
+            } catch (error) {
+                console.error('Error loading episodes:', error);
+            }
+        }
+        
+        function updateEpisodeCount(episodes) {
+            document.getElementById('episode-count').textContent = episodes.length + ' Episodes';
+        }
+        
+        let allEpisodes = [];
+        let activeFilters = { season: 'all', topic: 'all' };
+        
+        function renderEpisodes(episodes) {
+            allEpisodes = episodes;
+            applyFilters();
+        }
+        
+        function applyFilters() {
+            const filtered = allEpisodes.filter(ep => {
+                const seasonMatch = activeFilters.season === 'all' || ep.season === parseInt(activeFilters.season);
+                const topicMatch = activeFilters.topic === 'all' || ep.topics.includes(activeFilters.topic);
+                return seasonMatch && topicMatch;
+            });
+            
+            displayEpisodes(filtered);
+        }
+        
+        function displayEpisodes(episodes) {
+            const grid = document.getElementById('episodes-grid');
+            grid.innerHTML = episodes.map(ep => {
+                const initials = ep.guest
+                    .split(' ')
+                    .map(n => n[0])
+                    .join('')
+                    .toUpperCase()
+                    .substring(0, 2);
+                
+                const imageFile = `s${String(ep.season).padStart(2, '0')}e${String(ep.episode).padStart(2, '0')}-${ep.guest.toLowerCase().replace(/\s+/g, '-').replace(/[^\w-]/g, '')}.jpg`;
+                
+                return `
+                    <article class="episode-card" data-season="${ep.season}" data-topics="${ep.topics.join(',')}">
+                        <div class="episode-image">
+                            <img src="assets/images/episodes/${imageFile}" 
+                                 alt="${ep.guest} - ${ep.title}" 
+                                 loading="lazy"
+                                 onerror="this.parentElement.innerHTML='<div class=&quot;episode-avatar&quot;>${initials}</div>'">
+                        </div>
+                        <div class="episode-content">
+                            <div class="episode-meta">Season ${ep.season} • Episode ${ep.episode}</div>
+                            <h3 class="episode-title">${ep.title}</h3>
+                            <div class="episode-guest">${ep.guest}</div>
+                            <div class="episode-topics">
+                                ${ep.topics.slice(0, 2).map(topic => `<span class="topic-tag">${topic}</span>`).join('')}
+                            </div>
+                            <div class="episode-actions">
+                                <a href="#">Listen Now</a>
+                                <a href="#">Open episode</a>
+                            </div>
+                        </div>
+                    </article>
+                `;
+            }).join('');
+        }
+        
+        // Filter button listeners
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const filter = btn.dataset.filter;
+                const value = btn.dataset.value;
+                
+                document.querySelectorAll(`[data-filter="${filter}"]`).forEach(b => {
+                    b.classList.remove('active');
+                });
+                btn.classList.add('active');
+                
+                activeFilters[filter] = value;
+                applyFilters();
+            });
+        });
+        
+        // Load on page load
+        loadEpisodes();
+    </script>
+</body>
+</html>
